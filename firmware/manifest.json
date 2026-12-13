@@ -168,62 +168,6 @@
     "board_test_source": "maintainer_confirmation"
   },
   {
-    "project": "02-exercises/01-led-counter",
-    "file": "firmware/02-exercises/01-led-counter/firmware.hex",
-    "clock_mhz": 12,
-    "sha256": "8009f192ebc5e51e55b76dda252c741b6be5d2a64e4b7a8027e366401e7a64a6",
-    "board_tested": true,
-    "board_test_source": "maintainer_confirmation"
-  },
-  {
-    "project": "02-exercises/02-key-long-short",
-    "file": "firmware/02-exercises/02-key-long-short/firmware.hex",
-    "clock_mhz": 12,
-    "sha256": "33fabf7d6184cfc5a88e4f5fc44a849a514802e9e2786648971aff75bb2b1253",
-    "board_tested": true,
-    "board_test_source": "maintainer_confirmation"
-  },
-  {
-    "project": "02-exercises/03-eeprom-key-counter",
-    "file": "firmware/02-exercises/03-eeprom-key-counter/firmware.hex",
-    "clock_mhz": 12,
-    "sha256": "6babafd155797793fb4946af2c83584ec7aa3555e1b845ad3564a361eb4c10d0",
-    "board_tested": true,
-    "board_test_source": "maintainer_confirmation"
-  },
-  {
-    "project": "02-exercises/04-adc-voltage",
-    "file": "firmware/02-exercises/04-adc-voltage/firmware.hex",
-    "clock_mhz": 12,
-    "sha256": "d10ab6d86d656e2b5e084ec709b6a0cdd4719751adc2c782220f8967837166ba",
-    "board_tested": true,
-    "board_test_source": "maintainer_confirmation"
-  },
-  {
-    "project": "02-exercises/05-dac-output",
-    "file": "firmware/02-exercises/05-dac-output/firmware.hex",
-    "clock_mhz": 12,
-    "sha256": "8c6c5c28d954866c30c6b59f0bd8bb11a5d875e2418afbe7ef72ff35e31652da",
-    "board_tested": true,
-    "board_test_source": "maintainer_confirmation"
-  },
-  {
-    "project": "02-exercises/06-smart-lighting",
-    "file": "firmware/02-exercises/06-smart-lighting/firmware.hex",
-    "clock_mhz": 12,
-    "sha256": "50aca241124ca98ca0bcaebc1e882bce9df1f0080619587c9b3c02e7926d7c15",
-    "board_tested": true,
-    "board_test_source": "maintainer_confirmation"
-  },
-  {
-    "project": "02-exercises/07-temperature-display",
-    "file": "firmware/02-exercises/07-temperature-display/firmware.hex",
-    "clock_mhz": 12,
-    "sha256": "c324245349779ee42c7f97ea7622f2fd9a238589f845cf2f895be4d096f07f7f",
-    "board_tested": true,
-    "board_test_source": "maintainer_confirmation"
-  },
-  {
     "project": "03-past-exams/12-provincial",
     "file": "firmware/03-past-exams/12-provincial/firmware.hex",
     "clock_mhz": 12,

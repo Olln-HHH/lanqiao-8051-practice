@@ -1,6 +1,6 @@
 # 编译固件
 
-34份firmware.hex与源码目录一一对应，manifest.json记录工程、系统时钟及SHA-256。
+27份firmware.hex与源码目录一一对应，manifest.json记录工程、系统时钟及SHA-256。
 
 全部收录固件已实物验证通过。下载前核对对应README中的时钟、译码方式及外设连接。
 

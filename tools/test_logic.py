@@ -22,7 +22,6 @@ def main():
     extracted = "\n".join([
         function("03-past-exams/16-provincial/main.c", "Get_Voltage"),
         function("01-modules/10-pwm/main.c", "servicetimer0"),
-        function("02-exercises/02-key-long-short/main.c", "Server_Timer0"),
         function("03-past-exams/16-provincial/onewire.c", "OneWire_ReadRaw"),
     ])
     # int is mapped to a 16-bit short for these isolated C51 functions.
@@ -35,7 +34,7 @@ def main():
 #define bit unsigned char
 _Static_assert(sizeof(unsigned int)==2,"16-bit arithmetic required");
 _Static_assert(sizeof(unsigned long)==4,"32-bit long required");
-unsigned char sample,ad_val,count,pwm_duty,L1,press,TH0,TL0;
+unsigned char sample,ad_val,count,pwm_duty,L1,TH0,TL0;
 unsigned int voltage_int;
 unsigned char Ad_Read(unsigned char channel){(void)channel;return sample;}
 unsigned char scratch[9]={0x50,0x05,0x4b,0x46,0x7f,0xff,0x0c,0x10,0x1c};
@@ -66,10 +65,6 @@ int main(void){
         assert(on==duty);
     }
     puts("PASS PWM: all 101 duty levels and period wrap");
-    count=0;press=1;
-    for(i=0;i<10000;i++){Server_Timer0();}
-    assert(count==101);
-    puts("PASS long press: saturation after 10000 timer ticks");
     assert(!OneWire_ReadRaw(&raw)&&raw==1234&&starts==1);
     busy=1;assert(!OneWire_ReadRaw(&raw)&&raw==1234&&starts==1);
     busy=0;assert(OneWire_ReadRaw(&raw)&&raw==0x0550&&starts==2);
